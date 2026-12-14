@@ -23,7 +23,7 @@ describe("siam-toolkit test suite", () => {
 
   it("validates 13-digit Thai National ID checksum properly", () => {
     expect(isValidThaiNationalId("1234567890121")).toBe(true);
-    expect(isValidThaiNationalId("1112034563562")).toBe(false);
+    expect(isValidThaiNationalId("1112034563563")).toBe(false);
     expect(isValidThaiNationalId("12345")).toBe(false);
   });
 
