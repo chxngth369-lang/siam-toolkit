@@ -81,13 +81,12 @@
   </main>
   <footer>siam-toolkit · MIT License</footer>
   <script type="module">
-    // ดึงแพ็กเกจจริงที่เผยแพร่บน npm มาใช้งานโดยตรง ไม่ต้องเขียนโค้ดซ้ำ
     import {
       generatePromptPayPayload,
       bahtText,
       isValidThaiNationalId,
       isValidThaiMobileNumber
-    } from "https://esm.sh/siam-toolkit@0.1.0";
+    } from "https://esm.sh/siam-toolkit";
 
     const qrBox = document.getElementById("qrcode");
     const payloadEl = document.getElementById("pp-payload");
