@@ -1,6 +1,6 @@
 {
   "name": "siam-toolkit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-dependency TypeScript toolkit for Thai web development and PromptPay QR generation.",
   "type": "module",
   "main": "./dist/index.cjs",
